@@ -1,0 +1,1 @@
+This website is dedicated to making Physics simple, engaging, and meaningful. Here you’ll find clear explanations, problem-solving tips, and real-life applications that connect classroom lessons to the universe around us.
